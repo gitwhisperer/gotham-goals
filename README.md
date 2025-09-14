@@ -20,6 +20,16 @@ Open `index.html` directly:
 
 Data storage key (current): `gotham.goals.v1` (automatically migrates legacy `piggy.pockets.v1`).
 
+### One-line clone + serve + open (PowerShell)
+
+Copy & paste this single command into a PowerShell terminal (adjust the port if 5500 is taken):
+
+```powershell
+git clone https://github.com/gitwhisperer/gotham-goals.git ; cd gotham-goals ; python -m http.server 5500 ; Start-Process http://localhost:5500
+```
+
+If you already cloned the repository, run only the part after `git clone ...`.
+
 ## Design & Theming
 
 Dark Gotham palette (charcoal gradients) with a restrained accent yellow (#F5C518) for critical highlights. Typography leans on system + Inter fallback for clarity. Surfaces employ subtle elevation and radial accent washes to create depth without visual noise.
